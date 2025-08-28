@@ -5,12 +5,12 @@ function login(username, password) {
 
 module.exports = { login };
 
-function checkCredentals(username, password) {
+function checkCredentials(username, password) {
     return username && password;
 }
 
 function login(username, password) {
-    if (checkCredentals(username, password)) {
+    if (checkCredentials(username, password)) {
         return { success: true, token: 'abc123' };
     }
     return { success: false };
